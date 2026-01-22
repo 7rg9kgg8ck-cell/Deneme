@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Permit Verification</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: #f3f4f6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+      max-width: 420px;
+      width: 100%;
+      padding: 20px 22px 24px;
+      box-sizing: border-box;
+      border-top: 6px solid #16a34a;
+    }
+    .status-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .status-main {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .status-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      background-color: #16a34a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .status-text {
+      display: flex;
+      flex-direction: column;
+    }
+    .status-text-en {
+      font-size: 18px;
+      font-weight: 700;
+      color: #16a34a;
+    }
+    .status-text-ar {
+      font-size: 14px;
+      color: #16a34a;
+    }
+    .badge {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background-color: #dcfce7;
+      color: #166534;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .section {
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 1px solid #e5e7eb;
+    }
+    .section-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #6b7280;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .field {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+    .field-label {
+      color: #6b7280;
+    }
+    .field-value {
+      color: #111827;
+      font-weight: 500;
+      text-align: right;
+    }
+    .gate-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background-color: #eef2ff;
+      color: #3730a3;
+      font-size: 12px;
+      font-weight: 600;
+      margin-top: 6px;
+    }
+    .footer-note {
+      margin-top: 14px;
+      font-size: 11px;
+      color: #9ca3af;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- Üst Onay Alanı -->
+    <div class="status-row">
+      <div class="status-main">
+        <div class="status-icon">✓</div>
+        <div class="status-text">
+          <div class="status-text-en">Permit Active</div>
+          <div class="status-text-ar">تصريح نشط</div>
+        </div>
+      </div>
+      <div class="badge">Valid</div>
+    </div>
+
+    <!-- Kişisel Bilgiler -->
+    <div class="section">
+      <div class="section-title">Visitor Information</div>
+      <div class="field">
+        <div class="field-label">Name</div>
+        <div class="field-value">Merva Cibil</div>
+      </div>
+      <div class="field">
+        <div class="field-label">ID / Passport</div>
+        <div class="field-value">P78234911</div>
+      </div>
+      <div class="field">
+        <div class="field-label">Nationality</div>
+        <div class="field-value">TR</div>
+      </div>
+    </div>
+
+    <!-- Zaman Bilgisi -->
+    <div class="section">
+      <div class="section-title">Time Slot</div>
+      <div class="field">
+        <div class="field-label">Date</div>
+        <div class="field-value">22/01/2026</div>
+      </div>
+      <div class="field">
+        <div class="field-label">Time</div>
+        <div class="field-value">23:00 – 01:00</div>
+      </div>
+      <div class="field">
+        <div class="field-label">Status</div>
+        <div class="field-value">Active</div>
+      </div>
+    </div>
+
+    <!-- Kapı Bilgisi -->
+    <div class="section">
+      <div class="section-title">Access Point</div>
+      <div class="gate-pill">
+        Gate 37
+      </div>
+    </div>
+
+    <!-- Alt Not -->
+    <div class="footer-note">
+      Verify ID and time slot before granting access.
+    </div>
+  </div>
+</body>
+</html>
